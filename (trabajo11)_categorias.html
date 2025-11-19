@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Categorías Químicas</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="trabajo11.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Química</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="trabajo11.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="(trabajo11)_elementos.html">Elementos</a></li>
+        <li class="nav-item"><a class="nav-link active" href="(trabajo11)_categorias.html">Categorías</a></li>
+        <li class="nav-item"><a class="nav-link" href="extras.html">Extras</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Contenedor -->
+<div class="container mt-4">
+
+  <!-- Pestañas Bootstrap -->
+  <ul class="nav nav-tabs" id="myTab" role="tablist">
+
+    <li class="nav-item" role="presentation">
+      <button 
+        class="nav-link active" 
+        id="metales-tab" 
+        data-bs-toggle="tab" 
+        data-bs-target="#metales"
+        type="button" 
+        role="tab" 
+        aria-controls="metales"
+        aria-selected="true">
+        Metales
+      </button>
+    </li>
+
+    <li class="nav-item" role="presentation">
+      <button 
+        class="nav-link" 
+        id="noMetales-tab" 
+        data-bs-toggle="tab" 
+        data-bs-target="#noMetales"
+        type="button" 
+        role="tab" 
+        aria-controls="noMetales"
+        aria-selected="false">
+        No Metales
+      </button>
+    </li>
+
+  </ul>
+
+  <!-- Contenido -->
+  <div class="tab-content mt-3" id="myTabContent">
+
+    <div 
+      class="tab-pane fade show active" 
+      id="metales" 
+      role="tabpanel" 
+      aria-labelledby="metales-tab">
+      <p>Los metales son elementos químicos que se caracterizan por su brillo, alta densidad y maleabilidad, y son excelentes conductores del calor y la electricidad. Generalmente son sólidos a temperatura ambiente, con la excepción del mercurio. Su uso abarca desde herramientas y estructuras hasta componentes electrónicos, gracias a sus propiedades físicas. Se dividen en tipos como los ferrosos (con hierro) y no ferrosos, y se encuentran en la tabla periódica. </p>
+    </div>
+
+    <div 
+      class="tab-pane fade" 
+      id="noMetales" 
+      role="tabpanel" 
+      aria-labelledby="noMetales-tab">
+      <p>Los no metales son elementos químicos que carecen de propiedades metálicas, como la conductividad del calor y la electricidad, la maleabilidad y la ductilidad. Se encuentran en el lado derecho de la tabla periódica, excepto el hidrógeno. Algunos ejemplos incluyen el oxígeno, el carbono, el nitrógeno, el fósforo, los halógenos (como el flúor y el cloro) y los gases nobles (como el helio y el neón). </p>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- JS Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,88 +1,100 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title> Descubriendo America</title>
-    <link rel="stylesheet" href="trabajo10(benjamin_acosta).css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="trabajo11.css">
 
+  <title>Tabla Periódica - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
+
 <body>
-      <header>
-    <h1>Descubriendo América</h1>
-    <p>Historia, Cultura y Geografía del Continente Americano</p>
-  </header>
 
-  <div class="container">
-    <div class="section" id="historia">
-      <h2>Historia de América</h2>
-      <p>América fue habitada por civilizaciones indígenas milenarias como los mayas, incas y aztecas, antes de la llegada de los europeos en el siglo XV. La historia del continente incluye procesos de colonización, independencia y conformación de naciones modernas.</p>
-      <img src="america.jpeg" alt="Imagen representativa de la historia de América">
+<!-- Barra de Navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Química</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+     <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="trabajo11.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="(trabajo11)_elementos.html">Elementos</a></li>
+        <li class="nav-item"><a class="nav-link" href="(trabajo11)_categorias.html">Categorías</a></li>
+        <li class="nav-item"><a class="nav-link" href="extras.html">Extras</a></li>
+      </ul>
     </div>
-    <div class="section" id="cultura">
-      <h2>Cultura Americana</h2>
-      <p>La cultura del continente americano es una mezcla diversa de tradiciones indígenas, influencias europeas, africanas y asiáticas. Desde la música latina, el jazz y el tango, hasta la gastronomía típica como los tacos, la feijoada y el ceviche, América es un mosaico cultural vibrante.</p>
-      <img src="cultura_america.jpeg" alt="Imagen representativa de la cultura en América">
-    </div>
-    <div class="section" id="geografia">
-      <h2>Geografía de América</h2>
-      <p>América se extiende desde el Océano Ártico hasta el Cabo de Hornos. Está dividida en tres grandes regiones: América del Norte, América Central y América del Sur. Incluye grandes sistemas montañosos como las Rocosas y los Andes, vastas selvas como la del Amazonas, y múltiples climas.</p>
+  </div>
+</nav>
 
- <h3>Principales Países por Región</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Región</th>
-            <th>País</th>
-            <th>Capital</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>América del Norte</td>
-            <td>Estados Unidos</td>
-            <td>Washington D.C.</td>
-          </tr>
-          <tr>
-            <td>América Central</td>
-            <td>Mexico</td>
-            <td>Ciudad de Mexico</td>
-          </tr>
-          <tr>
-            <td>América del Sur</td>
-            <td>Brasil</td>
-            <td>Brasilia</td>
-          </tr>
-        </tbody>
-      </table>
-      
-    </div>
-   <div class="section"> <img src="geografiaamerica.jpg"></div>
-
-
+<!-- Carrusel -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
   </div>
 
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="tabla_periodica.png" class="d-block w-100" alt="Descripción imagen 1">
+    </div>
+    <div class="carousel-item">
+      <img src="tablaperiodicaquimicos.jpg" class="d-block w-100" alt="Descripción imagen 2">
+    </div>
+    <div class="carousel-item">
+      <img src="quimica.jpeg" class="d-block w-100" alt="Descripción imagen 3">
+    </div>
+  </div>
 
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
 
-  <footer>
-  <nav aria-label="Navegación de páginas">
-    <ul class="pagination justify-content-center">
-      <li class="page-item active">
-        <a class="page-link" href="trabajo10(benjamin_acosta).html">1</a>
-      </li>
-      <li class="page-item">
-        <a class="page-link" href="trabajo10(segundaparte).html">2</a>
-      </li>
-      <li class="page-item">
-        <a class="page-link" href="trabajo10(terceraparte).html">3</a>
-      </li>
-    </ul>
-  </nav>
-</footer>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+<!-- Explicación de la Tabla Periódica -->
+<section class="container mt-5">
+  <h2 class="text-center mb-4">¿Qué es la tabla periódica?</h2>
+  <p class="lead text-center">
+    La tabla periódica es una herramienta científica que organiza todos los elementos químicos conocidos según su número atómico, configuración electrónica y propiedades químicas.
+    Agrupa los elementos en filas llamadas <strong>periodos</strong> y columnas llamadas <strong>grupos</strong>, permitiendo observar patrones y comportamientos similares entre ellos.
+  </p>
+</section>
+
+<section class="container mt-5">
+  <h2 class="text-center mb-4">Más información sobre la Tabla Periódica</h2>
+  <p class="lead text-center">
+    La <strong>tabla periódica moderna</strong> no solo organiza los elementos, sino que también refleja cómo está estructurada la materia a nivel atómico.
+    Cada elemento tiene un <strong>número atómico</strong> que indica la cantidad de protones en su núcleo, y este número determina su posición en la tabla.
+  </p>
+
+  <p class="text-center">
+    Los elementos están ordenados según su <strong>configuración electrónica</strong>, lo que explica por qué los que pertenecen a una misma columna 
+    (llamada <em>grupo</em>) tienen propiedades químicas similares. Además, los científicos siguen <strong>descubriendo nuevos elementos</strong>,
+    especialmente los sintéticos creados en laboratorios, que se encuentran en la parte inferior de la tabla.
+  </p>
+
+  <p class="text-center">
+    La tabla periódica se actualiza oficialmente por la <strong>IUPAC</strong> 
+    (<em>Unión Internacional de Química Pura y Aplicada</em>), que es la organización encargada de aprobar los nombres y símbolos de los nuevos elementos.
+  </p>
+
+  <div class="alert alert-info text-center mt-4" role="alert">
+    <strong>Dato curioso:</strong> Los elementos más recientes añadidos a la tabla, como el oganessón (Og), fueron descubiertos en laboratorios 
+    mediante experimentos con partículas subatómicas.
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
-
-
 
